@@ -29,6 +29,15 @@
 - reddit
    - [r/badmathematics](https://www.reddit.com/r/badmathematics/)
       - [4chan explains the allure of mathematics](https://www.reddit.com/r/badmathematics/comments/359xhi/4chan_explains_the_allure_of_mathematics/)
+- The Hundred Greatest Theorems
+   - [🔗](http://pirate.shu.edu/~kahlnath/Top100.html)
+   - [🔗](https://web.archive.org/web/20090503150458/http://personal.stevens.edu/~nkahl/Top100Theorems.html)
+- [Formalizing 100 Theorems](https://www.cs.ru.nl/~freek/100/)
+- superprof.com / [The Most Famous Math Theories and Formulas Explained](https://www.superprof.com/blog/revolutionary-maths-equations/)
+- r/math
+   - [What is in your opinion the most beautiful mathematical theory or concept?](https://www.reddit.com/r/math/comments/mf5ytn/what_is_in_your_opinion_the_most_beautiful/)
+   - [What are the most important theorems in all of mathematics?](https://www.reddit.com/r/math/comments/z3yqh/what_are_the_most_important_theorems_in_all_of/)
+- Лекториум / [Введение в метаматематику](https://www.lektorium.tv/course/22845) (Андрей Бовыкин)
 
 # for Programmers
 
@@ -84,6 +93,7 @@
 
 - [Template:Areas of mathematics](https://en.wikipedia.org/wiki/Template:Areas_of_mathematics)
 - [Metamathematics](https://en.wikipedia.org/wiki/Metamathematics)  *is the study of mathematics itself using mathematical methods.*
+   - [Метаматематика](https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%B0%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0)
 - [Foundations of mathematics](https://en.wikipedia.org/wiki/Foundations_of_mathematics)  *is the study of the philosophical and logical and/or algorithmic basis of mathematics, or, in a broader sense, the mathematical investigation of what underlies the philosophical theories concerning the nature of mathematics.*
 - [Template:Foundations-footer](https://en.wikipedia.org/wiki/Template:Foundations-footer)  *Major topics in Foundations of Mathematics*
 - [Intuitionistic type theory](https://en.wikipedia.org/wiki/Intuitionistic_type_theory)  *is a type theory and an alternative foundation of mathematics.*
@@ -126,6 +136,8 @@
 - [GNU Octave](https://en.wikipedia.org/wiki/GNU_Octave)  *is a scientific programming language for scientific computing and numerical computation.*
 - [Structuralism (philosophy of mathematics)](https://en.wikipedia.org/wiki/Structuralism_(philosophy_of_mathematics))  *is a theory in the philosophy of mathematics that holds that mathematical theories describe structures of mathematical objects.*
 - [Mathematical object](https://en.wikipedia.org/wiki/Mathematical_object)  *is an abstract concept arising in mathematics.*
+- [Category:Mathematical theorems](https://en.wikipedia.org/wiki/Category:Mathematical_theorems)
+- [List of mathematical theories](https://en.wikipedia.org/wiki/List_of_mathematical_theories)
 
 # Courses
 
@@ -231,26 +243,12 @@
    - [WikipediA](https://en.wikipedia.org/wiki/The_Princeton_Companion_to_Mathematics)
    - r/math / [Why is Princeton's Companion to Mathematics is so renowned?](https://www.reddit.com/r/math/comments/w0zfvd/why_is_princetons_companion_to_mathematics_is_so/)
    - [🔗](https://sites.math.rutgers.edu/~zeilberg/akherim/PCM.pdf)
+- [Серия - Популярные лекции по математике (62 выпуска) [1950-1972, DjVu]](https://rutracker.net/forum/viewtopic.php?t=283267)
 
 # YouTube
 
 - [Berdov Math](https://www.youtube.com/user/berdovcom)
 - [Геометрия ПРОСТО.](https://www.youtube.com/channel/UCqFPTca-Ph64osKOiZfkylQ)
-
-# Numbers
-
-- QuantaMagazine.com / [How the Human Brain Contends With the Strangeness of Zero](https://www.quantamagazine.org/how-the-human-brain-contends-with-the-strangeness-of-zero-20241018/)
-   - Хабр / [Как человеческий мозг справляется с таким странным понятием, как ноль](https://habr.com/ru/articles/883356/)
-- SecurityLab.ru / [Вы тоже считали, что ноль — это ничто? Очень зря](https://www.securitylab.ru/news/559202.php)
-- SecurityLab.ru / [Разгадка √2: от кризиса к триумфу математической мысли](https://www.securitylab.ru/news/549439.php)
-- SecurityLab.ru / [Почему 2 — лучшее число: cекреты от гениального математика](https://www.securitylab.ru/news/552195.php)
-- PI
-   - WIRED / [Can’t Wrap Your Head Around Pi? Here’s a Cool Visual to Help](https://www.wired.com/story/cant-wrap-your-head-around-pi-heres-a-cool-visual-to-help/)
-   - LiveScience.com / [How do we know pi is an irrational number?](https://www.livescience.com/physics-mathematics/mathematics/how-do-we-know-pi-is-an-irrational-number)
-   - SecurityLab.ru / [Записать конечным количеством символов невозможно: математик о природе пи](https://www.securitylab.ru/news/557342.php)
-- SecurityLab.ru / [Тайный код Вселенной: Как число 137 управляет мирозданием](https://www.securitylab.ru/news/544920.php)
-- MIT Technology Review / [Is this number prime? There’s a game for that.](https://www.technologyreview.com/2021/07/18/1029440/prime-number-game/)
-- iXBT / [Квантовая механика: предел сложности? Достаточно ли комплексных чисел для описания Вселенной?](https://www.ixbt.com/live/science/kvantovaya-mehanika-predel-slozhnosti-dostatochno-li-kompleksnyh-chisel-dlya-opisaniya-vselennoy.html)
 
 # Mathematical theory of everything
 
@@ -276,6 +274,7 @@
 - MIT News / [A computer scientist pushes the boundaries of geometry](https://news.mit.edu/2023/justin-solomon-pushing-geometric-boundaries-1212)
 - NV.ua / [Математики открыли новую геометрическую форму](https://techno.nv.ua/popscience/matematiki-otkryli-novuyu-geometricheskuyu-formu-50451212.html)
 - [𝐀 𝐠𝐫𝐞𝐚𝐭 𝐯𝐢𝐬𝐮𝐚𝐥𝐢𝐳𝐚𝐭𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐛𝐫𝐢𝐧𝐠𝐬 𝐠𝐞𝐨𝐦𝐞𝐭𝐫𝐲 𝐭𝐨 𝐥𝐢𝐟𝐞](https://www.linkedin.com/posts/%F0%9D%90%80-%F0%9D%90%A0%F0%9D%90%AB%F0%9D%90%9E%F0%9D%90%9A%F0%9D%90%AD-%F0%9D%90%AF%F0%9D%90%A2%F0%9D%90%AC%F0%9D%90%AE%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A2%F0%9D%90%B3%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%A7-ugcPost-7467775387305967617-DvRS/)
+- poisknews.ru / [Геометрия как инстинкт: ученый доказала, что крысы и младенцы понимают пространство так же, как и взрослые люди](https://poisknews.ru/kognitivnaya-nauka/geometriya-kak-instinkt-uchenyj-dokazala-chto-krysy-i-mladenczy-ponimayut-prostranstvo-tak-zhe-kak-i-vzroslye-lyudi/)
 
 ## Algebraic geometry
 
@@ -322,6 +321,8 @@
 - iXBT / [Математика и лабиринты: как найти выход из любой головоломки с помощью топологии](https://www.ixbt.com/live/offtopic/matematika-i-labirinty-kak-nayti-vyhod-iz-lyuboy-golovolomki-s-pomoschyu-topologii.html)
 - YouTube / [Physics for the Birds](https://www.youtube.com/@physicsforthebirds) / [The Topological Problem with Voting](https://www.youtube.com/watch?v=v5ev-RAg7Xs)
 - Cantor’s Paradise / [The Topology of Matrix Multiplication Is Beautiful](https://www.cantorsparadise.com/the-topology-of-matrix-multiplication-is-beautiful-e00d0122c1c9) by *Kasper Müller*
+- Quanta Magazine / [What Is a Manifold?](https://www.quantamagazine.org/what-is-a-manifold-20251103/)
+   - [Что такое топологическое многообразие?](https://habr.com/ru/articles/965024/)
 
 # Mathematical analysis
 
@@ -334,7 +335,9 @@
       - [Высшая математика. Математический анализ](https://openedu.ru/course/mipt/MATAN/)
 - YouTube / [The Math Sorcerer](https://www.youtube.com/@TheMathSorcerer) / [The Easiest Calculus Book In The World](https://www.youtube.com/watch?v=m7dAhwe0ZTY)
 - freeCodeCamp.org / [Learn College Calculus and Implement with Python](https://www.freecodecamp.org/news/learn-college-calculus-and-implement-with-python/)  *Calculus is a powerful tool for understanding change, motion, and growth - and it's good to know as a dev. In this new College Calculus course, Ed teaches you the key concepts through the lens of Python. You'll learn about limits, derivative rules, slope interpretation, various theorems, and how to apply symbolic math libraries like SymPy for graphing & computation.*
-- Хабр / [Производная: математический инструмент для описания реальности](https://habr.com/ru/articles/897710/)
+- Хабр
+   - [Производная: математический инструмент для описания реальности](https://habr.com/ru/articles/897710/)
+   - [Топ-5 алгоритмов из курса матана, которые реально пригодятся в работе](https://habr.com/ru/companies/timeweb/articles/930752/)
 - Quanta Magazine / [The Jagged, Monstrous Function That Broke Calculus](https://www.quantamagazine.org/the-jagged-monstrous-function-that-broke-calculus-20250123/)
    - Рваная, чудовищная функция, которая сломала математический анализ
       - [Хабр](https://habr.com/ru/articles/883880/)
@@ -413,6 +416,7 @@
 - SecurityLab.ru / [Простая формула, меняющая мир: как теорема Байеса помогает нам заглянуть в будущее](https://www.securitylab.ru/news/552938.php)
 - Skillbox Media / [Парадокс Монти Холла: объяснение загадки о трёх дверях простыми словами](https://skillbox.ru/media/code/paradoks-monti-holla/)
 - Scientific American / [Why Probability Probably Doesn’t Exist (but It’s Useful to Act like It Does)](https://www.scientificamerican.com/article/why-probability-probably-doesnt-exist-but-its-useful-to-act-like-it-does/)
+- ЭКОНС / [«Формула всего»: универсальная теорема Байеса для объяснения реальности](https://econs.online/articles/bookshelf/formula-vsego-universalnaya-teorema-bayesa-dlya-obyasneniya-realnosti/)
 
 ## Statistics
 
@@ -483,6 +487,9 @@
 - YouTube / [@TheMathSorcerer](https://www.youtube.com/@TheMathSorcerer) / [Linear Algebra in 4 Weeks](https://www.youtube.com/watch?v=kMMjSMPjP6Q)
 - [A “Grammar Lesson” for Linear Algebra](https://math.hawaii.edu/~lee/linear/grammar.pdf) by *E. L. Lady*
 - TowardsDataScience.com / [A bird’s eye view of linear algebra: The measure of a map — determinant](https://towardsdatascience.com/a-birds-eye-view-of-linear-algebra-the-measure-of-a-map-determinant-1e5fd752a3be) by *Rohit Pandey*
+- Хабр
+   - [Линейная алгебра: четыре разных подхода к одной задаче](https://habr.com/ru/articles/953338/)
+   - [Давайте забудем всё про скалярное и векторное. Есть способ гораздо лучше](https://habr.com/ru/articles/960192/)
 
 ### Numerical linear algebra / applied linear algebra
 
@@ -521,7 +528,9 @@
 
 - Wikipedia
    - [Category theory](https://en.wikipedia.org/wiki/Category_theory)
+      - [Теория категорий](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9)
 - Хабр / [Теория категорий и красота математики](https://habr.com/ru/articles/901104/)
+- SecurityLab.ru / [300 лет математики боялись считать живую природу — слишком сложно. Теория категорий укротила биосферу и эпидемии](https://www.securitylab.ru/news/570094.php)
 
 # Mathematical optimization / mathematical programming
 
@@ -574,6 +583,10 @@
    - Открытое образование
       - [Теория игр](https://openedu.ru/course/mipt/GAMETH/)
    - dev.by / [курс по теории игр Стенфордского университета для IT-специалистов](https://devby.io/news/teoriya-igr-adviser-2024-04-26)
+- iXBT / [Как математика Джона Нэша управляет ИТ-системами: реальная теория игр против мифа из «Игр разума»](https://www.ixbt.com/live/science/kak-matematika-dzhona-nesha-upravlyaet-it-sistemami-realnaya-teoriya-igr-protiv-mifa-iz-igr-razuma.html)
+- Books
+   - ["Introduction to Game Theory: a Discovery Approach"](https://nordstrommath.com/IntroGameTheoryText) by Jennifer Firkins Nordstrom
+      - [Cliff Pickover](https://x.com/pickover/status/2064533312266207327)
 
 # Combinatorics
 
@@ -720,6 +733,7 @@
 # Teaching
 
 - Cambridge Day / [Teach math like we teach music](https://www.cambridgeday.com/2023/11/06/teach-math-like-we-teach-music/)
+- cs.hse.ru / [«Туман рассеивается, и я вижу красоту»: математик Роман Авдеев — о докторской диссертации, радости открытия и цитрусовых растениях](https://cs.hse.ru/news/1166179441.html)
 
 # Monetization
 
@@ -735,10 +749,12 @@
    - [MATHVISTA: ИИ, который может спасти мир от сложных математических проблем](https://www.securitylab.ru/news/545584.php)
    - [Математика больше не эксклюзивна человеку. И это — начало новой эры](https://www.securitylab.ru/news/560166.php)  *7 июня, 2025*
    - [Тест Гёделя пройден: GPT-5 первым из ИИ создал новую математику вместо решения старых задач](https://www.securitylab.ru/news/564002.php)
+   - [Математика больше не для гениев-одиночек — нобелевский лауреат доказал, что ИИ и толпа справляются с задачами быстрее](https://www.securitylab.ru/news/573588.php)  *9 июня, 2026*
 - Хабр
    - [Как DeepSeek создает новые (мета)математические теории](https://habr.com/ru/articles/900426/)  *13 апр 2025*
    - [Google DeepMind представила ИИ, который помогает математикам открывать новые теоремы](https://habr.com/ru/companies/bothub/news/952780/)
    - [GPT-5-Pro необычным способом «закрыла» нерешенную математическую задачу](https://habr.com/ru/news/955704/)
+   - [Терренс Тао: ИИ превращает математику в подобие open source-разработки](https://habr.com/ru/news/982708/)
    - [Математик создал задачу, неподвластную ИИ. GPT-5.4 ее решила](https://habr.com/ru/news/1010196/)  *14 мар 2026*
 - [gpt5 can solve MINOR open math problems, those that would require a day/few days of a good PhD student](https://www.linkedin.com/posts/sebastien-bubeck-6b558a1a5_its-becoming-increasingly-clear-that-gpt5-activity-7376678284044120064-sbDr/)
 - Medium / [If AI doesn’t Think, why can it do Math?](https://fferoz.medium.com/if-ai-doesnt-think-why-can-it-do-math-311493d3cffa)  *Jan 4, 2026*
@@ -749,7 +765,9 @@
 - iXBT
    - [Шахматный ИИ не смог освоить игру Ним из-за неспособности освоить математическую логику](https://www.ixbt.com/live/sw/specialisty-obnaruzhili-slepye-zony-v-tehnologii-obucheniya-shahmatnyh-ii.html)  *16 марта 2026*
    - [Искусственный интеллект от OpenAI сокрушил 80-летнюю математическую гипотезу Пауля Эрдёша](https://www.ixbt.com/news/2026/05/21/iskusstvennyj-intellekt-ot-openai-sokrushil-80letnjuju-matematicheskuju-gipotezu-paulja-jerdjosha.html)  *2026-05-21*
-- QuantaMagazine.org / [The AI Revolution in Math Has Arrived](https://www.quantamagazine.org/the-ai-revolution-in-math-has-arrived-20260413/)  *April 13, 2026*
+- QuantaMagazine.org
+   - [The AI Revolution in Math Has Arrived](https://www.quantamagazine.org/the-ai-revolution-in-math-has-arrived-20260413/)  *April 13, 2026*
+   - [How Terry Tao Became an Evangelist for AI in Math](https://www.quantamagazine.org/how-terry-tao-became-an-evangelist-for-ai-in-math-20260608/)  *June 8, 2026*
 
 # LOLZ
 

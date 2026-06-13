@@ -39,5 +39,8 @@
 
 # AI
 
-- QuantaMagazine.org / [Mathematical Beauty, Truth and Proof in the Age of AI](https://www.quantamagazine.org/mathematical-beauty-truth-and-proof-in-the-age-of-ai-20250430/)
-   - [LinkedIn](https://www.linkedin.com/posts/association-for-computing-machinery_mathematical-beauty-truth-and-proof-in-the-activity-7327698332452069377-9qts/)
+- QuantaMagazine.org
+   - [Mathematical Beauty, Truth and Proof in the Age of AI](https://www.quantamagazine.org/mathematical-beauty-truth-and-proof-in-the-age-of-ai-20250430/)  *April 30, 2025*
+      - [LinkedIn](https://www.linkedin.com/posts/association-for-computing-machinery_mathematical-beauty-truth-and-proof-in-the-activity-7327698332452069377-9qts/)
+   - [How Terry Tao Became an Evangelist for AI in Math](https://www.quantamagazine.org/how-terry-tao-became-an-evangelist-for-ai-in-math-20260608/)  *June 8, 2026*
+      - [Lean is software that allows mathematical proofs to be written and checked as computer code. Mathematician Terence Tao uses it as a part of his collaborative approach to solving complex mathematical problems.](https://x.com/QuantaMagazine/status/2064818412572799080)
