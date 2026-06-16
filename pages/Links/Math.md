@@ -260,69 +260,9 @@
 
 # Geometry
 
-- Wikipedia
-   - [Barycentric coordinate system](https://en.wikipedia.org/wiki/Barycentric_coordinate_system)  *location of a point is specified by reference to a simplex (a triangle for points in a plane, a tetrahedron for points in three-dimensional space, etc.)*
-- Courses
-   - Открытое образование
-      - [Геометрия и группы](https://openedu.ru/course/mipt/GEOMGR/)  *понимание сути математики - то есть её геометрического воплощения. И в первую очередь это изучение свойств фигур, инвариантных относительно действия некоторой группы преобразований.*
-- Т—Ж / [«Трудно учиться по хорошей, но скуч­ной книге»: как я пишу учебники по геоме­трии](https://journal.tinkoff.ru/maths-schoolbook/)
-- [Geometry to Algebra and Back Again](https://jackrusher.com/pwl-2023/)
-   - YouTube / ["From Geometry to Algebra and Back Again: 4000 Years of Papers"](https://www.youtube.com/watch?v=1cRFfYQYGxE) by *Jack Rusher*
-- PopularMechanics.com / [Mathematicians Are Building the Perfect Periodic Table of Shapes](https://www.popularmechanics.com/science/math/a45533729/periodic-table-of-shapes/)
-- [Euclidea.xyz](https://www.euclidea.xyz/)  *Geometric Constructions Game with Straightedge and Compass*
-   - [VK.com](https://vk.com/euclidea)
-- MIT News / [A computer scientist pushes the boundaries of geometry](https://news.mit.edu/2023/justin-solomon-pushing-geometric-boundaries-1212)
-- NV.ua / [Математики открыли новую геометрическую форму](https://techno.nv.ua/popscience/matematiki-otkryli-novuyu-geometricheskuyu-formu-50451212.html)
-- [𝐀 𝐠𝐫𝐞𝐚𝐭 𝐯𝐢𝐬𝐮𝐚𝐥𝐢𝐳𝐚𝐭𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐛𝐫𝐢𝐧𝐠𝐬 𝐠𝐞𝐨𝐦𝐞𝐭𝐫𝐲 𝐭𝐨 𝐥𝐢𝐟𝐞](https://www.linkedin.com/posts/%F0%9D%90%80-%F0%9D%90%A0%F0%9D%90%AB%F0%9D%90%9E%F0%9D%90%9A%F0%9D%90%AD-%F0%9D%90%AF%F0%9D%90%A2%F0%9D%90%AC%F0%9D%90%AE%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A2%F0%9D%90%B3%F0%9D%90%9A%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%A7-ugcPost-7467775387305967617-DvRS/)
-- poisknews.ru / [Геометрия как инстинкт: ученый доказала, что крысы и младенцы понимают пространство так же, как и взрослые люди](https://poisknews.ru/kognitivnaya-nauka/geometriya-kak-instinkt-uchenyj-dokazala-chto-krysy-i-mladenczy-ponimayut-prostranstvo-tak-zhe-kak-i-vzroslye-lyudi/)
-
-## Algebraic geometry
-
-- YouTube / [Aleph 0](https://www.youtube.com/@Aleph0) / [What is algebraic geometry?](https://www.youtube.com/watch?v=MflpyJwhMhQ)
-
-## Analytic geometry
-
-- Courses
-   - Открытое образование
-      - [Аналитическая геометрия](https://openedu.ru/course/mipt/AN_GEOM/)
-- r/mathematics / [Demidovich](https://www.reddit.com/r/mathematics/comments/1jdpfsi/demidovich/?show=original)
-
-## Computational geometry
-
-- Wikipedia
-   - [Category:Computational geometry](https://en.wikipedia.org/wiki/Category:Computational_geometry)
-   - [Category:Geometric data structures](https://en.wikipedia.org/wiki/Category:Geometric_data_structures)
-
 ## Combinatorial geometry
 
 - Wolfram MathWorld / [Combinatorial Geometry](https://mathworld.wolfram.com/CombinatorialGeometry.html)
-
-## Differential geometry
-
-- Wikipedia
-   - [Differential geometry](https://en.wikipedia.org/wiki/Differential_geometry) *is a mathematical discipline that studies the geometry of smooth shapes and smooth spaces, otherwise known as smooth manifolds.*
-
-### Discrete differential geometry
-
-- Wikipedia
-   - [Discrete differential geometry](https://en.wikipedia.org/wiki/Discrete_differential_geometry) *is the study of discrete counterparts of notions in differential geometry. Instead of smooth curves and surfaces, there are polygons, meshes, and simplicial complexes. It is used in the study of computer graphics, geometry processing and topological combinatorics.*
-- [YouTube / Lecture videos for an intro course on Discrete Differential Geometry at Carnegie Mellon University (15-458)](https://www.youtube.com/playlist?list=PL9_jI1bdZmz0hIrNCMQW1YmZysAiIYSSS)
-- [Course notes on Discrete Differential Geometry, covering Laplace operators, parametric surfaces, discrete mappings, conformal geometry, and optimal transport](http://geometry.cs.cmu.edu/ddgshortcourse/)
-
-# Trigonometry
-
-- [The Origins of Trigonometric Functions (sine, cosine, tangent, cotangent, secant, and cosecant)](https://www.cantorsparadise.com/the-origins-of-trigonometric-functions-sine-cosine-tangent-cotangent-secant-and-cosecant-d6dad7d8bef8) by *Sunny Labh*
-- YouTube
-   - [Уроки Шаталова / Тригонометрия](https://www.youtube.com/playlist?list=PLQelkEOscFG-m50VZjkErP_Tx3C01YgV3)
-- [Trigonometry is full of repeating patterns 🔺📐](https://www.linkedin.com/posts/trigonometry-is-full-of-repeating-patterns-ugcPost-7464181767646699520-ijVY/)
-
-# Topology
-
-- iXBT / [Математика и лабиринты: как найти выход из любой головоломки с помощью топологии](https://www.ixbt.com/live/offtopic/matematika-i-labirinty-kak-nayti-vyhod-iz-lyuboy-golovolomki-s-pomoschyu-topologii.html)
-- YouTube / [Physics for the Birds](https://www.youtube.com/@physicsforthebirds) / [The Topological Problem with Voting](https://www.youtube.com/watch?v=v5ev-RAg7Xs)
-- Cantor’s Paradise / [The Topology of Matrix Multiplication Is Beautiful](https://www.cantorsparadise.com/the-topology-of-matrix-multiplication-is-beautiful-e00d0122c1c9) by *Kasper Müller*
-- Quanta Magazine / [What Is a Manifold?](https://www.quantamagazine.org/what-is-a-manifold-20251103/)
-   - [Что такое топологическое многообразие?](https://habr.com/ru/articles/965024/)
 
 # Mathematical analysis
 
@@ -459,38 +399,6 @@
 
 # Algebra
 
-- [freeCodeCamp.org / Free College Algebra Course (with Python Code!)](https://www.freecodecamp.org/news/college-algebra-course-with-python-code/)
-   - [YouTube](https://www.youtube.com/watch?v=i7vOAcUo5iA)
-- YouTube / [@TheMathSorcerer](https://www.youtube.com/@TheMathSorcerer) / [Super Hardcore Algebra](https://www.youtube.com/watch?v=psQJ6mlwTLY)
-- [The Grammar of Algebra](https://www.jstor.org/stable/3029270) by *E. Justin Hills*
-- Wikipedia
-   - [Algebraic structure](https://en.wikipedia.org/wiki/Algebraic_structure)
-- nLab
-   - [algebra](https://ncatlab.org/nlab/show/algebra)
-
-## Linear algebra
-
-- Wikipedia
-   - [Template:Linear algebra](https://en.wikipedia.org/wiki/Template:Linear_algebra)
-   - [Householder transformation](https://en.wikipedia.org/wiki/Householder_transformation)  *is a linear transformation that describes a reflection about a plane or hyperplane containing the origin.*
-- [Devpractice Team. Линейная алгебра на Python](https://devpractice.ru/book-linalg-python/) - 114 страниц
-- [Immersive Math](http://immersivemath.com/ila/index.html)  *This is a nice interactive free textbook on linear algebra*
-- Courses
-   - [MIT OpenCourseWare](https://ocw.mit.edu/)
-      - [YouTube](https://www.youtube.com/@mitocw)
-         - [Gilbert Strang lectures on Linear Algebra (MIT)](https://www.youtube.com/playlist?list=PL49CF3715CB9EF31D)
-   - Открытое образование
-      - [Линейная алгебра](https://openedu.ru/course/mipt/LINALG/)
-      - [Высшая математика. Линейная алгебра и элементы топологии](https://openedu.ru/course/mipt/HIGHMATH2/)
-   - freeCodeCamp.org
-      - [Linear Algebra Crash Course - Mathematics for Machine Learning and Generative AI](https://www.freecodecamp.org/news/linear-algebra-crash-course-mathematics-for-machine-learning-and-generative-ai/)
-- YouTube / [@TheMathSorcerer](https://www.youtube.com/@TheMathSorcerer) / [Linear Algebra in 4 Weeks](https://www.youtube.com/watch?v=kMMjSMPjP6Q)
-- [A “Grammar Lesson” for Linear Algebra](https://math.hawaii.edu/~lee/linear/grammar.pdf) by *E. L. Lady*
-- TowardsDataScience.com / [A bird’s eye view of linear algebra: The measure of a map — determinant](https://towardsdatascience.com/a-birds-eye-view-of-linear-algebra-the-measure-of-a-map-determinant-1e5fd752a3be) by *Rohit Pandey*
-- Хабр
-   - [Линейная алгебра: четыре разных подхода к одной задаче](https://habr.com/ru/articles/953338/)
-   - [Давайте забудем всё про скалярное и векторное. Есть способ гораздо лучше](https://habr.com/ru/articles/960192/)
-
 ### Numerical linear algebra / applied linear algebra
 
 - [OpenBLAS](https://www.openblas.net/) – это одна из реализаций библиотеки базовых подпрограмм линейной алгебры (BLAS) с открытым исходным кодом. Отличительной особенностью библиотеки, широко используемой в академической среде, является высокий уровень оптимизации кода под различные процессорные архитектуры. Другими словами, она позволяет «выжимать максимум» из каждого поддерживаемого процессора при ее использовании для выполнения операций с векторами и матрицами.
@@ -498,19 +406,6 @@
    - [Armadillo (C++ library)](https://en.wikipedia.org/wiki/Armadillo_(C%2B%2B_library))
    - [Eigen](https://ru.wikipedia.org/wiki/Eigen)
 - [Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares](https://web.stanford.edu/~boyd/vmls/) *guides the reader through practical use-cases*
-
-## Computer algebra / algebraic computation / symbolic computation
-
-- Wikipedia
-   - [Computer algebra](https://en.wikipedia.org/wiki/Computer_algebra)
-      - [Символьные вычисления](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B2%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F)
-   - [Computer algebra system](https://en.wikipedia.org/wiki/Computer_algebra_system)
-      - [Система компьютерной алгебры](https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D0%B0%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D1%8B)
-   - [List of computer algebra systems](https://en.wikipedia.org/wiki/List_of_computer_algebra_systems)
-   - [Maxima (software)](https://en.wikipedia.org/wiki/Maxima_(software)) *is a computer algebra system (CAS)*
-- Courses
-   - Открытое образование
-      - [Wolfram: система компьютерной алгебры](https://openedu.ru/course/mipt/WOLFRAM/)
 
 ## Geometric algebra / real Clifford algebra
 
@@ -531,62 +426,6 @@
       - [Теория категорий](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9)
 - Хабр / [Теория категорий и красота математики](https://habr.com/ru/articles/901104/)
 - SecurityLab.ru / [300 лет математики боялись считать живую природу — слишком сложно. Теория категорий укротила биосферу и эпидемии](https://www.securitylab.ru/news/570094.php)
-
-# Mathematical optimization / mathematical programming
-
-- Wikipedia
-   - [Template:Mathematical optimization software](https://en.wikipedia.org/wiki/Template:Mathematical_optimization_software)
-   - [List of optimization software](https://en.wikipedia.org/wiki/List_of_optimization_software)
-   - [Comparison of optimization software](https://en.wikipedia.org/wiki/Comparison_of_optimization_software)
-- [**Mathematical Optimization and Economic Analysis**](https://link.springer.com/book/10.1007/978-0-387-89552-9) by *Mikulás Luptácik* - 294 pages
-- **[Building and Solving Mathematical Programming Models. 50 Practical Examples](https://link.springer.com/book/10.1007/978-3-030-97626-2)** by *José Manuel García Sánchez* - 401 pages
-   - *The book presents the construction and resolution of 50 optimization problems, divided into five levels of difficulty, although assigning a level of difficulty is subjective in some cases. The first levels are dedicated toward problems oriented to learning the model construction methodology. The difficulty increases with the levels, up to the complex optimization environments presented in the last level. Despite this, understanding all the problems, including the last levels, is feasible after knowing the modeling methodology and progressing with analysis of the problems from the beginning.*
-- [Optimization Methods in Business Analytics](https://web.mit.edu/15.053/www/) by *James B. Orlin*
-
-## Linear programming (LP) / linear optimization
-
-- Wikipedia
-   - [Linear programming](https://en.wikipedia.org/wiki/Linear_programming) *is a method to achieve the best outcome (such as maximum profit or lowest cost) in a [mathematical model](https://en.wikipedia.org/wiki/Mathematical_model) whose requirements are represented by linear relationships.*
-- GitHub
-   - Maxime Labonne
-      - [Articles](https://mlabonne.github.io/blog/)
-         - [Introduction to Constraint Programming in Python](https://mlabonne.github.io/blog/constraintprogramming/)
-      - [mlabonne/linear-programming-course: Hands-on course about linear programming and mathematical optimization.](https://github.com/mlabonne/Linear-Programming-Course)
-
-## Discrete optimization
-
-- Coursera
-   - [Basic Modeling for Discrete Optimization](https://www.coursera.org/learn/basic-modeling)
-   - [Advanced Modeling for Discrete Optimization](https://www.coursera.org/learn/advanced-modeling)
-   - [Discrete Optimization](https://www.coursera.org/learn/discrete-optimization)
-- [Brilliant Math & Science Wiki / Discrete Optimization Modelling (with MiniZinc)](https://brilliant.org/wiki/discrete-optimization-modelling-with-minizinc/)
-
-## Combinatorial optimization
-
-- Wikipedia
-   - [Combinatorial optimization](https://en.wikipedia.org/wiki/Combinatorial_optimization)
-   - [Travelling salesman problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem)  *NP-hard problem in combinatorial optimization*
-- [MIT OpenCourseWare / Mathematics / Combinatorial Optimization](https://ocw.mit.edu/courses/18-433-combinatorial-optimization-fall-2003/)
-- [Papers With Code](https://paperswithcode.com/) / [Combinatorial Optimization](https://paperswithcode.com/task/combinatorial-optimization)
-- [Brilliant Math & Science Wiki / Combinatorial Optimization](https://brilliant.org/wiki/combinatorial-optimization/)
-- YouTube
-   - [Solving Combinatorial Optimization Problems with Constraint Programming and OscaR](https://www.youtube.com/watch?v=opXBR00z_QM)
-
-# Game theory
-
-- [The Evolution of Trust – an interactive guide to the game theory of why & how we trust each other](https://ncase.me/trust/)
-- [Battleship. Optimal Sunk-cost Strategy](https://www.nulliq.dev/posts/battleship/)
-   - [Радио-Т Подкаст](https://radio-t.com/p/2022/04/02/podcast-800/)
-- Wikipedia
-   - [Template:Game theory](https://en.wikipedia.org/wiki/Template:Game_theory)
-- Courses
-   - Открытое образование
-      - [Теория игр](https://openedu.ru/course/mipt/GAMETH/)
-   - dev.by / [курс по теории игр Стенфордского университета для IT-специалистов](https://devby.io/news/teoriya-igr-adviser-2024-04-26)
-- iXBT / [Как математика Джона Нэша управляет ИТ-системами: реальная теория игр против мифа из «Игр разума»](https://www.ixbt.com/live/science/kak-matematika-dzhona-nesha-upravlyaet-it-sistemami-realnaya-teoriya-igr-protiv-mifa-iz-igr-razuma.html)
-- Books
-   - ["Introduction to Game Theory: a Discovery Approach"](https://nordstrommath.com/IntroGameTheoryText) by Jennifer Firkins Nordstrom
-      - [Cliff Pickover](https://x.com/pickover/status/2064533312266207327)
 
 # Combinatorics
 
