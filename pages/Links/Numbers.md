@@ -17,6 +17,7 @@
 # Простые числа
 
 - MIT Technology Review / [Is this number prime? There’s a game for that.](https://www.technologyreview.com/2021/07/18/1029440/prime-number-game/)
+- [Гений за кассой Subway. Как в 58 лет решить задачу, над которой мир ломал голову 150 лет](https://www.linkedin.com/posts/%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9-%D0%B7%D0%B0-%D0%BA%D0%B0%D1%81%D1%81%D0%BE%D0%B9-subway-%D0%BA%D0%B0%D0%BA-%D0%B2-58-%D0%BB%D0%B5%D1%82-%D1%80%D0%B5%D1%88%D0%B8%D1%82%D1%8C-share-7472560774788382720-ln9q/)
 
 # Комплексные числа
 
