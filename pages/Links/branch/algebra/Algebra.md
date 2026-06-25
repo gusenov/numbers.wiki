@@ -16,3 +16,7 @@
    - [Алгебра](https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%B5%D0%B1%D1%80%D0%B0)  *раздел математики, который можно нестрого охарактеризовать как обобщение и расширение арифметики; в этом разделе числа и другие математические объекты обозначаются буквами и другими символами, что позволяет записывать и исследовать их свойства в самом общем виде.*
 - [History of algebra](https://en.wikipedia.org/wiki/History_of_algebra)
 - [Algebraic structure](https://en.wikipedia.org/wiki/Algebraic_structure)
+
+# Books
+
+- [Занимательная алгебра](https://www.at.alleng.org/d/math/math178.htm) (Я.И. Перельман)

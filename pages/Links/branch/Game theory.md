@@ -11,6 +11,7 @@
 - Books
    - ["Introduction to Game Theory: a Discovery Approach"](https://nordstrommath.com/IntroGameTheoryText) by Jennifer Firkins Nordstrom
       - [Cliff Pickover](https://x.com/pickover/status/2064533312266207327)
+- MIT News / [In game theory, generalists sometimes win out over specialists](https://news.mit.edu/2026/game-theory-generalists-sometimes-win-out-over-specialists-0617)
 
 # Wiki
 

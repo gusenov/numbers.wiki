@@ -562,12 +562,26 @@
    - The next course is 2019 Spring MATH 225B Metamathematics taught by [Antonio Montalban](https://math.berkeley.edu/~antonio/)
       - will use the textbook he is writing, see [Computable Structure Theory: Within the arithmetic](https://math.berkeley.edu/~antonio/CSTpart1.pdf)
 
+# People
+
+- 张益唐
+   - Wiki
+      - [Yitang Zhang](https://en.wikipedia.org/wiki/Yitang_Zhang)
+      - [Чжан Итан](https://ru.wikipedia.org/wiki/%D0%A7%D0%B6%D0%B0%D0%BD_%D0%98%D1%82%D0%B0%D0%BD)
+- مریم میرزاخانی
+   - Wiki
+      - [Maryam Mirzakhani](https://en.wikipedia.org/wiki/Maryam_Mirzakhani)
+         - [Мариа́м Мирзахани́](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%80%D0%B7%D0%B0%D1%85%D0%B0%D0%BD%D0%B8,_%D0%9C%D0%B0%D1%80%D0%B8%D0%B0%D0%BC)
+   - QuantaMagazine.com / [Years After the Early Death of a Math Genius, Her Ideas Gain New Life](https://www.quantamagazine.org/years-after-the-early-death-of-a-math-genius-her-ideas-gain-new-life-20250303/)
+      - Хабр / [Гений Марьям Мирзахани и её математическое наследие](https://habr.com/ru/companies/first/articles/899428/)
+
 # Career
 
 - Skillbox Media / [Наиболее востребованными среди российских учителей оказались математики](https://skillbox.ru/media/education/naibolee-vostrebovannymi-sredi-rossiyskikh-uchiteley-okazalis-matematiki/)  *6 окт 2023*
 - Т—Ж / [Как живет студент и репетитор по математике в Москве с доходом 160 000 ₽](https://journal.tinkoff.ru/diary-student-repetitor-msk-160k/)  *06.05.24*
 - NASA / [Career Spotlight: Mathematician (Ages 14-18)](https://www.nasa.gov/learning-resources/career-spotlight-mathematician-ages-14-18/)
 - ЖЖ / ru_math / [Российская наука и математика](https://ru-math.livejournal.com/852627.html)  *18 февраля 2025*
+- ХОЛОД / [Я работаю учителем математики в США](https://holod.media/2025/07/21/ya-rabotayu-uchitelem-matematiki-v-ssha/)
 
 # Teaching
 

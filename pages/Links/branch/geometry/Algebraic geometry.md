@@ -1,6 +1,7 @@
 # misc.
 
 - YouTube / [Aleph 0](https://www.youtube.com/@Aleph0) / [What is algebraic geometry?](https://www.youtube.com/watch?v=MflpyJwhMhQ)
+- PHYS.ORG / [The shape of the universe revealed through algebraic geometry](https://phys.org/news/2025-08-universe-revealed-algebraic-geometry.html)
 
 # Wiki
 
