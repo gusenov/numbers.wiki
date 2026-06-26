@@ -17,6 +17,7 @@
 - Хабр
    - [Линейная алгебра: четыре разных подхода к одной задаче](https://habr.com/ru/articles/953338/)
    - [Давайте забудем всё про скалярное и векторное. Есть способ гораздо лучше](https://habr.com/ru/articles/960192/)
+- [Graphical Linear Algebra](https://graphicallinearalgebra.net/)
 
 # Wiki
 
