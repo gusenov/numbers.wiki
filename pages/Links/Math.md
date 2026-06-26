@@ -38,6 +38,7 @@
    - [What is in your opinion the most beautiful mathematical theory or concept?](https://www.reddit.com/r/math/comments/mf5ytn/what_is_in_your_opinion_the_most_beautiful/)
    - [What are the most important theorems in all of mathematics?](https://www.reddit.com/r/math/comments/z3yqh/what_are_the_most_important_theorems_in_all_of/)
 - Лекториум / [Введение в метаматематику](https://www.lektorium.tv/course/22845) (Андрей Бовыкин)
+- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по математике](https://www.youtube.com/playlist?list=PLh6dVTO7f4FZ8nsOwGKnTuRV-BC174zyB)
 
 # for Programmers
 
