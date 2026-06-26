@@ -1,5 +1,6 @@
 - [[Linear algebra|Linear algebra]]
 - [[Computer algebra|Computer algebra]]
+- [[Geometric algebra|Geometric algebra]]
 
 # misc.
 

@@ -39,6 +39,7 @@
    - [What are the most important theorems in all of mathematics?](https://www.reddit.com/r/math/comments/z3yqh/what_are_the_most_important_theorems_in_all_of/)
 - Лекториум / [Введение в метаматематику](https://www.lektorium.tv/course/22845) (Андрей Бовыкин)
 - YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по математике](https://www.youtube.com/playlist?list=PLh6dVTO7f4FZ8nsOwGKnTuRV-BC174zyB)
+- [ПАНМАТЕМАТИКА](https://www.youtube.com/playlist?list=PLH3NNipqeM1vPZjcwzi0hyhdgc7jdyBOv) (Алексей Савватеев)
 
 # for Programmers
 

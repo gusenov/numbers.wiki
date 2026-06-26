@@ -4,6 +4,8 @@
 - YouTube
    - [Уроки Шаталова / Тригонометрия](https://www.youtube.com/playlist?list=PLQelkEOscFG-m50VZjkErP_Tx3C01YgV3)
 - [Trigonometry is full of repeating patterns 🔺📐](https://www.linkedin.com/posts/trigonometry-is-full-of-repeating-patterns-ugcPost-7464181767646699520-ijVY/)
+- Хабр
+   - [Ну и пригодились тебе твои синусы?](https://habr.com/ru/articles/1047390/)
 
 # Wiki
 
