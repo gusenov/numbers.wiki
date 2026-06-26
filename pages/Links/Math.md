@@ -38,8 +38,11 @@
    - [What is in your opinion the most beautiful mathematical theory or concept?](https://www.reddit.com/r/math/comments/mf5ytn/what_is_in_your_opinion_the_most_beautiful/)
    - [What are the most important theorems in all of mathematics?](https://www.reddit.com/r/math/comments/z3yqh/what_are_the_most_important_theorems_in_all_of/)
 - Лекториум / [Введение в метаматематику](https://www.lektorium.tv/course/22845) (Андрей Бовыкин)
-- YouTube / [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по математике](https://www.youtube.com/playlist?list=PLh6dVTO7f4FZ8nsOwGKnTuRV-BC174zyB)
-- [ПАНМАТЕМАТИКА](https://www.youtube.com/playlist?list=PLH3NNipqeM1vPZjcwzi0hyhdgc7jdyBOv) (Алексей Савватеев)
+- YouTube
+   - [ПостНаука](https://www.youtube.com/@postnauka) / [Лекции по математике](https://www.youtube.com/playlist?list=PLh6dVTO7f4FZ8nsOwGKnTuRV-BC174zyB)
+   - [ПАНМАТЕМАТИКА](https://www.youtube.com/playlist?list=PLH3NNipqeM1vPZjcwzi0hyhdgc7jdyBOv) (Алексей Савватеев)
+   - [Летний Математический Лекторий](https://www.youtube.com/@smlspb)
+   - [@TheoriesofEverything](https://www.youtube.com/@TheoriesofEverything) / [Mathematics](https://www.youtube.com/playlist?list=PLZ7ikzmc6zlOlqGK83Qy6OBi6nQ-e0x81)
 
 # for Programmers
 
@@ -409,25 +412,10 @@
    - [Eigen](https://ru.wikipedia.org/wiki/Eigen)
 - [Introduction to Applied Linear Algebra – Vectors, Matrices, and Least Squares](https://web.stanford.edu/~boyd/vmls/) *guides the reader through practical use-cases*
 
-## Geometric algebra / real Clifford algebra
-
-- Wikipedia
-   - [Geometric algebra](https://en.wikipedia.org/wiki/Geometric_algebra) *is an extension of elementary algebra to work with geometrical objects such as vectors.*
-- [Comparison of vector algebra and geometric algebra](https://en.wikipedia.org/wiki/Comparison_of_vector_algebra_and_geometric_algebra)
-- [Rigid Geometric Algebra](https://rigidgeometricalgebra.org/wiki/index.php?title=Main_Page)
-
 ## Group theory
 
 - SecurityLab.ru / [Теория групп: как простая математика объясняет устройство вселенной](https://www.securitylab.ru/news/551846.php)
 - Хабр / [Язык мироздания — теория групп и теория категорий](https://habr.com/ru/articles/879808/)
-
-# Category theory
-
-- Wikipedia
-   - [Category theory](https://en.wikipedia.org/wiki/Category_theory)
-      - [Теория категорий](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9)
-- Хабр / [Теория категорий и красота математики](https://habr.com/ru/articles/901104/)
-- SecurityLab.ru / [300 лет математики боялись считать живую природу — слишком сложно. Теория категорий укротила биосферу и эпидемии](https://www.securitylab.ru/news/570094.php)
 
 # Combinatorics
 
@@ -535,11 +523,6 @@
       - [Men of Modern Mathematics](https://www.eamesoffice.com/the-work/men-of-modern-mathematics/)  *The Eames Office produced the 12-foot timeline for IBM, who, for decades, distributed the teaching tool to schools across the nation.*
       - [Vintage Men of Modern Mathematics](https://www.eamesoffice.com/product/vintage-men-of-modern-mathematics/)  *A 1960s timeline of the math that shapes our world.*
    - [Charles Eames Graphic Time Line on the History of Mathematicians -- Prepared For IBM](https://www.raremaps.com/gallery/detail/63350) (Barry Lawrence Ruderman Antique Maps Inc.)
-
-# Blogs
-
-- [The n-Category Café](https://golem.ph.utexas.edu/category/)
-   - [Structure-Like Stuff](https://golem.ph.utexas.edu/category/2010/10/structurelike_stuff.html)
 
 # Extremums
 

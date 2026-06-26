@@ -20,15 +20,20 @@
 # ∞
 
 - QuantaMagazine.com
+   - [Is Mathematics Mostly Chaos or Mostly Order?](https://www.quantamagazine.org/is-mathematics-mostly-chaos-or-mostly-order-20250620/)
+      - Хабр / [Иерархия бесконечностей: порядок и хаос в математике](https://habr.com/ru/companies/first/articles/948666/)
    - [How Can Infinity Come in Many Sizes?](https://www.quantamagazine.org/how-can-infinity-come-in-many-sizes-20260223/)
    - [The Man Who Stole Infinity](https://www.quantamagazine.org/the-man-who-stole-infinity-20260225/)
 - Scientific American / [What if Infinity Didn’t Exist?](https://www.scientificamerican.com/article/what-if-infinity-didnt-exist/)
 - Хабр
+   - [Виды бесконечностей и вынос мозга](https://habr.com/ru/articles/445904/)
    - Краткая история бесконечности
       - [Часть 1](https://habr.com/ru/companies/psb/articles/913870/)
       - [Часть 2](https://habr.com/ru/companies/psb/articles/916984/)
 - iXBT / [Математики решили «отменить» бесконечность: почему ученые хотят переписать главные законы Вселенной](https://www.ixbt.com/live/science/matematiki-reshili-otmenit-beskonechnost-pochemu-uchenye-hotyat-perepisat-glavnye-zakony-vselennoy.html)
 - New Scientist / [Why mathematicians want to destroy infinity – and may succeed](https://www.newscientist.com/article/2489813-why-mathematicians-want-to-destroy-infinity-and-may-succeed/)
+- r/math
+   - [How many types of infinity are there?](https://www.reddit.com/r/math/comments/65fj8o/how_many_types_of_infinity_are_there/?show=original)
 
 # Вещественные числа
 
