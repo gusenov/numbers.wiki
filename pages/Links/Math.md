@@ -351,20 +351,6 @@
 - Гмурман В.Е. Теория вероятностей и математическая статистика
 - [Introduction to Probability, Statistics, and Random Processes](https://www.probabilitycourse.com/) by *Hossein Pishro-Nik*
 
-## Probability theory
-
-- Wikipedia
-   - [Rule of succession](https://en.wikipedia.org/wiki/Rule_of_succession)  *used, particularly to estimate underlying probabilities when there are few observations or events that have not been observed to occur at all in (finite) sample data.*
-- Боровков А.А. Теория вероятностей
-- Courses
-   - Открытое образование
-      - [Введение в теорию вероятностей](https://openedu.ru/course/mipt/PROBTH/)
-      - [Случайные процессы](https://openedu.ru/course/mipt/STOCH/)
-- SecurityLab.ru / [Простая формула, меняющая мир: как теорема Байеса помогает нам заглянуть в будущее](https://www.securitylab.ru/news/552938.php)
-- Skillbox Media / [Парадокс Монти Холла: объяснение загадки о трёх дверях простыми словами](https://skillbox.ru/media/code/paradoks-monti-holla/)
-- Scientific American / [Why Probability Probably Doesn’t Exist (but It’s Useful to Act like It Does)](https://www.scientificamerican.com/article/why-probability-probably-doesnt-exist-but-its-useful-to-act-like-it-does/)
-- ЭКОНС / [«Формула всего»: универсальная теорема Байеса для объяснения реальности](https://econs.online/articles/bookshelf/formula-vsego-universalnaya-teorema-bayesa-dlya-obyasneniya-realnosti/)
-
 ## Statistics
 
 - Wikipedia
@@ -390,14 +376,6 @@
    - [Статистика Для Начинающих](https://www.youtube.com/playlist?list=PL9tOmloyeblZcLwMvik_kqwV5PEYVi4_k)
 - Журнал «Код» / [Что такое нормальное распределение и как оно предсказывает будущее](https://thecode.media/gauss/)
 - Skillbox Media / [Нормальное распределение (или распределение Гаусса): что это, от чего зависит и по какому закону работает](https://skillbox.ru/media/code/o-normalnom-raspredelenii-prostymi-slovami/)
-
-# Queueing theory
-
-- Wikipedia
-   - [Queueing theory](https://en.wikipedia.org/wiki/Queueing_theory)  *is the mathematical study of waiting lines, or queues.*
-      - [Теория массового обслуживания (теория очередей)](https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)  *раздел теории вероятностей, целью исследований которого является рациональный выбор структуры системы обслуживания и процесса обслуживания на основе изучения потоков требований на обслуживание, поступающих в систему и выходящих из неё, длительности ожидания и длины очередей. В теории массового обслуживания используются методы теории вероятностей и математической статистики.*
-   - [Категория:Теория массового обслуживания](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
-- [twirpx.com / Академическая и специальная литература / Математика / Теория вероятностей и математическая статистика / Теория вероятностей / Теория массового обслуживания (теория очередей)](https://www.twirpx.com/files/science/mathematics/tvms/probability_theory/queuing_theory/)
 
 # O.R. (operations research, operational research)
 
