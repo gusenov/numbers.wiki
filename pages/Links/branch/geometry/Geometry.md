@@ -4,6 +4,10 @@
 - [[Differential geometry|Differential geometry]]
    - [[Discrete differential geometry|Discrete differential geometry]]
 
+# Books
+
+- [Geometry for Programmers](https://www.manning.com/books/geometry-for-programmers) by *Oleksandr Kaleniuk* - 440 pages
+
 # misc.
 
 - Courses
